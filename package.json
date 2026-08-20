@@ -11,7 +11,7 @@
   "dependencies": {
     "body-parser": "1.19.0",
     "cheerio": "1.0.0-rc.10",
-    "express": "4.17.1",
+    "express": "4.22.0",
     "nodemon": "2.0.7",
     "readline": "1.3.0",
     "request": "2.88.2"
